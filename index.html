@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hyunzi's tree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <button class="stage" id="stage" type="button">
+      <canvas id="tree"></canvas>
+    </button>
+
+    <div class="brand">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8A93F2" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/>
+      </svg>
+      hyunzi's tree
+    </div>
+
+    <p class="hint sr-only" id="hint"></p>
+  </div>
+
+  <script src="tree-engine.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
